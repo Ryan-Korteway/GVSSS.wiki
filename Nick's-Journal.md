@@ -4,6 +4,7 @@ Team meeting, discussed prospectus, project features, and developed product back
 
 2045 - 2215  
 GitHub bootcamp and product backlog development.  
+![](GVSSS/nick_git_bootcamp.png)  
   
 Time: 3 hrs
 _______________________
