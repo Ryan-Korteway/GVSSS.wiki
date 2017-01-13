@@ -1,1 +1,42 @@
-Journal
+Git exercises worked on 1-11-17 and 1-13-17 for about an hour
+Git bootcamp answers
+1. what files existed as of commit 4b40046 (Adding aliases)? Hint: use the checkout command
+baz.c cat.c dog.c foo.c goat.c names.txt
+
+2. Which commit introduced the line bahhhhh into goat.c? Who wrote that line? Hint: look at the mystery commits!
+4a2e1f2b , kenny
+
+3. Make sure you're on master (git checkout master). Which commit removed the file foo.c?
+c98ac8b
+* 78653c6 -(HEAD -> pull-request, origin/pull-request, origin/master, origin/HEAD, master) 
+* 3a4bfb9 - Revert "Adding aliases" (4 minutes ago) <Michael Christensen>
+*   0be3d23 - merged my dogs (6 minutes ago) <Michael Christensen>
+ * b26d6aa - (origin/merge-exercise) added squirtle's family (3 years, 3 months ago) <Kenny Yu>
+ * ead6bf6 - added bulbasaur's family (3 years, 3 months ago) <Kenny Yu>
+ * 4bcd101 - added charmander's family (3 years, 3 months ago) <Kenny Yu>
+ * 2957f3e - Adding pokemon to dog.c (3 years, 4 months ago) <Kenny Yu>
+*  f071ab6 - Added my own dogs (11 minutes ago) <Michael Christensen>
+*  717e8df - Added simpsons (13 minutes ago) <Michael Christensen>
+*  257a04c - Added cheese (14 minutes ago) <Michael Christensen>
+*  032b4cb - (origin/master, origin/HEAD) added info.csv (3 years, 3 months ago) <Kenny Yu>
+*  21c2ab9 - update README to point to hcs wiki (3 years, 3 months ago) <Kenny Yu>
+*  701962d - Update README.md (3 years, 3 months ago) <Kenny Yu>
+*  cb20ea9 - Initial commit (3 years, 3 months ago) <Kenny Yu>
+*  c98ac8b - mystery4 (3 years, 4 months ago) <Kenny Yu>
+*  4a2e1f2 - mystery3 (3 years, 4 months ago) <Kenny Yu>
+*  ea23a14 - mystery2 (3 years, 4 months ago) <Kenny Yu>
+*  06aae4b - mystery1 (3 years, 4 months ago) <Kenny Yu>  
+* 4b40046 - Adding aliases (3 years, 4 months ago) <Kenny Yu>
+* ca9321f - Added names.txt (3 years, 4 months ago) <Kenny Yu>
+* d068c7d - Removed bar.c (3 years, 4 months ago) <Kenny Yu>
+* f6f7928 - Add kitty to cat.c (3 years, 4 months ago) <Kenny Yu>
+* e1ebe64 - Added cat (3 years, 4 months ago) <Kenny Yu>
+* 657231d - Added dog (3 years, 4 months ago) <Kenny Yu>
+* 8ad8411 - Added goat (3 years, 4 months ago) <Kenny Yu>
+* 259aae7 - Added baz (3 years, 4 months ago) <Kenny Yu>
+
+
+1/12/17
+Team meeting from 12-130, miscellaneous research from 130-2
+
+TOTAL TIME: 3 hrs
