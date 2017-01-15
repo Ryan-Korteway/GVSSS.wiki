@@ -61,3 +61,6 @@ Did online research and brainstorming in terms of how to implement the app and h
 1-15-17 1:05 pm to 3:28 pm
 Did online research and followed along to a google coding tutorial to try and integrate a google sign in button into the sample app to allow for signing in via google to our final project code. Code/sample app worked once most of the way and then never again, currently cannot tell if this is due to bad sample code copy/paste or something being difficult with the emulator itself. While the button itself was not successful, the use of firebase to authenticate people through an email address and a password that they themselves set up should still be viable with the proper amount of research into the firebase API and documents and learning how to tie code and UI elements together properly. 
 --------------
+1-15-17 4:45 pm to 6:10 pm
+Additional coding, debugging, and research to attempt getting the sign in with google sign in to work in his sample app. Cannot determine if the issue is with Firebase or his/the demo code.
+--------------
