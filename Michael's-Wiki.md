@@ -39,4 +39,11 @@ c98ac8b
 1/12/17
 Team meeting from 12-130, miscellaneous research from 130-2
 
-TOTAL TIME: 3 hrs
+1/15/17 
+Miscellaneous research trying to get my mac OS working 1 hour
+1 hours on starting to remember Xcode
+
+1/16/17
+Met with Ryan for an hour and half and then continued research for 2 more hours.
+
+TOTAL TIME: 8.5 hrs
