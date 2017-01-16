@@ -53,7 +53,7 @@ $ git lg
 * 259aae7 - Added baz (3 years, 4 months ago) <Kenny Yu>
 * e17d953 - Added lines to bar and foo (3 years, 4 months ago) <Kenny Yu>
 * 3461acf - Initial commit (3 years, 4 months ago) <Kenny Yu>
-***
+**
 --------------
 1-14-17 1:30 pm to 2:45 pm
 Did online research and brainstorming in terms of how to implement the app and how to lay out the features/components necessary for said features throughout the app in the UI.
