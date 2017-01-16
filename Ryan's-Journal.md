@@ -53,7 +53,7 @@ $ git lg
 * 259aae7 - Added baz (3 years, 4 months ago) <Kenny Yu>
 * e17d953 - Added lines to bar and foo (3 years, 4 months ago) <Kenny Yu>
 * 3461acf - Initial commit (3 years, 4 months ago) <Kenny Yu>
-
+***
 --------------
 1-14-17 1:30 pm to 2:45 pm
 Did online research and brainstorming in terms of how to implement the app and how to lay out the features/components necessary for said features throughout the app in the UI.
@@ -64,3 +64,8 @@ Did online research and followed along to a google coding tutorial to try and in
 1-15-17 4:45 pm to 6:10 pm
 Additional coding, debugging, and research to attempt getting the sign in with google sign in to work in his sample app. Cannot determine if the issue is with Firebase or his/the demo code.
 --------------
+1-16-17 3:00 pm to 3:30 pm
+Trouble shooted with Professor Engelsma about the inability of my test app to sign us in. got things fixed, when in doubt, redownload the google plist file.
+--------------
+1-16-17 5:10 pm to 5:40 pm 
+made comments on most of the issues for the different steps of our app and how to implement them or how the implementation of different features/principles could potentially work out.
