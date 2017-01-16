@@ -9,7 +9,7 @@ Time: 3 hrs
 _______________________
 
 1/13/2017  
-1300-1530  
+1300-1430  
 Continued work on Prospectus and Backlog items. Some research into names.  
 
 Time: 1.5 hrs  
