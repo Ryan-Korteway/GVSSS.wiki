@@ -74,3 +74,8 @@ Trouble shooted with Professor Engelsma about the inability of my test app to si
 1-16-17 5:10 pm to 5:40 pm 
 
 Made comments on most of the issues for the different steps of our app and how to implement them or how the implementation of different features/principles could potentially work out.
+
+--------------
+1-17-17 7:45 pm to 7:55 pm 
+
+Made a pair of comments on some issues and did some research as to how to do firebase email address and password based account set ups and log ins
