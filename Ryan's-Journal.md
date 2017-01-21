@@ -58,18 +58,22 @@ $ git lg
 1-14-17 1:30 pm to 2:45 pm
 
 Did online research and brainstorming in terms of how to implement the app and how to lay out the features/components necessary for said features throughout the app in the UI.
+
 --------------
 1-15-17 1:05 pm to 3:28 pm
 
-Did online research and followed along to a google coding tutorial to try and integrate a google sign in button into the sample app to allow for signing in via google to our final project code. Code/sample app worked once most of the way and then never again, currently cannot tell if this is due to bad sample code copy/paste or something being difficult with the emulator itself. While the button itself was not successful, the use of firebase to authenticate people through an email address and a password that they themselves set up should still be viable with the proper amount of research into the firebase API and documents and learning how to tie code and UI elements together properly. 
+Did online research and followed along to a google coding tutorial to try and integrate a google sign in button into the sample app to allow for signing in via google to our final project code. Code/sample app worked once most of the way and then never again, currently cannot tell if this is due to bad sample code copy/paste or something being difficult with the emulator itself. While the button itself was not successful, the use of firebase to authenticate people through an email address and a password that they themselves set up should still be viable with the proper amount of research into the firebase API and documents and learning how to tie code and UI elements together properly.
+ 
 --------------
 1-15-17 4:45 pm to 6:10 pm
 
 Additional coding, debugging, and research to attempt getting the sign in with google sign in to work in his sample app. Cannot determine if the issue is with Firebase or his/the demo code.
+
 --------------
 1-16-17 3:00 pm to 3:30 pm
 
 Trouble shooted with Professor Engelsma about the inability of my test app to sign us in. got things fixed, when in doubt, redownload the google plist file.
+
 --------------
 1-16-17 5:10 pm to 5:40 pm 
 
@@ -79,3 +83,11 @@ Made comments on most of the issues for the different steps of our app and how t
 1-17-17 7:45 pm to 7:55 pm 
 
 Made a pair of comments on some issues and did some research as to how to do firebase email address and password based account set ups and log ins
+
+---------------
+1-21-17 2:37 pm to 2:54 pm
+
+Started looking over an IOS firebase tutorial to teach how to sign in via email and use the real time database to 
+save and share data between firebase and a users device. Will begin completing said tutorial at some point in the near future.
+
+----------------
