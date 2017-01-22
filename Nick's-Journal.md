@@ -21,3 +21,17 @@ Added all backlog items to GitHub. Finalized prospectus and uploaded to GitHub.
 
 Time: 1.5 hrs  
 _______________________
+
+1/20/2017  
+1500-1600  
+Meeting with group via Google Hangouts and project research. Pushed first bit of code to GitHub.  
+
+Time: 1 hr  
+_______________________
+
+1/22/2017  
+1300-1430  
+Changes to storyboards, testing commits, pushes, and pulls through Xcode interface. Analyzing how git merges and handles storyboards.  
+
+Time: 1.5 hrs  
+_______________________
