@@ -1,3 +1,5 @@
+Total Time: 8.5 hrs
+
 1/22/2017  
 1300-1430  
 Changes to storyboards, testing commits, pushes, and pulls through Xcode interface. Analyzing how git merges and handles storyboards.  
