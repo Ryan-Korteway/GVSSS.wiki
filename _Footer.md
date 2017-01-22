@@ -1,1 +1,0 @@
-Total Time: 8.5 hrs
