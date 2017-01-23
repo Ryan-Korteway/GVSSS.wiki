@@ -46,4 +46,12 @@ Miscellaneous research trying to get my mac OS working 1 hour
 1/16/17
 Met with Ryan for an hour and half and then continued research for 2 more hours.
 
-TOTAL TIME: 8.5 hrs
+1/20/17 - Met virtually with entire group and then did various research - 2 hours
+
+1/21/17-1/22/17
+Set up a mac vm in the cloud and did some refresh work on Xcode development.  researched braintree
+implementation - 4 hours
+
+
+
+TOTAL TIME: 14.5 hrs
