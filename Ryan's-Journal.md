@@ -91,3 +91,9 @@ Started looking over an IOS firebase tutorial to teach how to sign in via email 
 save and share data between firebase and a users device. Will begin completing said tutorial at some point in the near future.
 
 ----------------
+
+1-22-17 6:47 pm to 8 pm and 8:40 pm to 9:25 pm
+
+Worked through a google code labs tutorial to learn about firebase sign in via email and firebase database saving/creating. Its going to need some picking apart though to figure out how to keep it at one database entry per user for profiles, updating entries for location information updates etc.
+
+----------------- 
