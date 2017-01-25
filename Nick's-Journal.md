@@ -1,7 +1,7 @@
 Total Time: 11 hrs
 
 1/25/2017  
-1600-1700  
+0730-0800  
 Continued with Firebase getting started guide. Implemented sample app and was able to write and read from the database. 
 
 Time: 0.5 hrs  
