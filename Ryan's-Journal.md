@@ -97,3 +97,9 @@ save and share data between firebase and a users device. Will begin completing s
 Worked through a google code labs tutorial to learn about firebase sign in via email and firebase database saving/creating. Its going to need some picking apart though to figure out how to keep it at one database entry per user for profiles, updating entries for location information updates etc.
 
 ----------------- 
+
+1 - 25 - 17 7 pm to 8:30 pm
+
+Researched firebase functions and features to improve our apps functionality and back end features and tracking.
+
+-----------------
