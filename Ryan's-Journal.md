@@ -103,3 +103,5 @@ Worked through a google code labs tutorial to learn about firebase sign in via e
 Researched firebase functions and features to improve our apps functionality and back end features and tracking.
 
 -----------------
+
+current running total of time (rough estimate): 9 hours and 55 minutes
