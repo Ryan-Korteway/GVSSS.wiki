@@ -1,4 +1,31 @@
-Total Time: 11 hrs
+Total Time: 19.5 hrs
+
+1/28/2017 
+1100-1230  
+Group meeting to hash out feasibility section responsibilities and presentation topics. Also discussed desired functionality for matching riders to drivers, logging in (Google vs Firebase), and troubleshooting.
+ 
+0800-1100  
+Continued with Firebase authentication and sign out functionality. Storyboard/view functionality in Xcode.
+
+Time: 4.5 hrs  
+_______________________
+
+1/27/2017  
+1600-1800  
+Continued with Firebase authentication and storyboard navigation on Xcode.
+
+Time: 2 hrs  
+_______________________
+
+1/26/2017  
+1510-1700
+Work on UI, storyboards, navigation, and Firebase log in and authentication on Xcode. 
+
+1300-1400  
+Group meeting. Discussed feasibility report and Firebase log in types.
+
+Time: 2 hrs 
+_______________________
 
 1/25/2017  
 0730-0800  
