@@ -104,4 +104,10 @@ Researched firebase functions and features to improve our apps functionality and
 
 -----------------
 
-current running total of time (rough estimate): 9 hours and 55 minutes
+1 -27/28 - 17 7 pm to 12:10 am 
+
+worked on implementing the sign in and sign up methods in a new project of my own and attempted to begin database filing and updating calls. only attempted because I did not get that far due to UI issues causing my app to crash inexplicably. 
+
+-----
+
+current running total of time (rough estimate): 15 hours and 5 minutes
