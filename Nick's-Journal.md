@@ -1,13 +1,16 @@
-Total Time: 19.5 hrs  
+Total Time: 27 hrs  
 
 1/28/2017  
+1300-2030  
+Spent all day coding and building the storyboards, navigation, segues, etc for the app. Also spent several hours researching and implemented data management through Firebase.
+
 1100-1230  
 Group meeting to hash out feasibility section responsibilities and presentation topics. Also discussed desired functionality for matching riders to drivers, logging in (Google vs Firebase), and troubleshooting.
  
 0800-1100  
 Continued with Firebase authentication and sign out functionality. Storyboard/view functionality in Xcode.
 
-Time: 4.5 hrs  
+Time: 12 hrs  
 _______________________
 
 1/27/2017  
