@@ -52,6 +52,20 @@ Met with Ryan for an hour and half and then continued research for 2 more hours.
 Set up a mac vm in the cloud and did some refresh work on Xcode development.  researched braintree
 implementation - 4 hours
 
+1/23/17 
+meeting with group - 1 hours
 
+1/26/17
+meeting with group and various work on the payment method - 2.5 hours
 
-TOTAL TIME: 14.5 hrs
+1/27/17 
+various braintree app work - 3 hours
+
+1/28-29/17
+further development of braintree implementation, got payment working in an iOS app using braintree
+API for client to us.  Further research on how to implement a peer to peer braintree system needed.
+At this time it looks like we would need each driver to give us their braintree merchant ID which
+does not seem ideal.  Also set up a small Python server that sends clients their client/transaction
+ID's needed to process a transaction.  time - 13 hours
+
+TOTAL TIME: 33 hrs
