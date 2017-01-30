@@ -108,6 +108,29 @@ Researched firebase functions and features to improve our apps functionality and
 
 worked on implementing the sign in and sign up methods in a new project of my own and attempted to begin database filing and updating calls. only attempted because I did not get that far due to UI issues causing my app to crash inexplicably. 
 
------
+------------------
 
-current running total of time (rough estimate): 15 hours and 5 minutes
+1-28-17 11 am to 1:35 pm 
+
+meeting, documents and presentation preps and research
+
+--------------
+
+1:45 pm to 2:20 pm 1-28-17, 
+
+additional research into notifications and messages before deciding on making something ourselves from scratch and writing up the tutorials "how it works" section of the app.
+
+--------------
+
+1- 28-17 2:40 pm to 3:15 pm, 
+
+worked on the database schema and discussing its contents with my partners.
+
+--------------
+
+1-29-17 12:45 pm to 3:10 pm, 3:30 pm to 6:30 pm
+
+Worked on integrating firebase into the existing UI and testing the creation of both rider and driver accounts and their various fields within the database.
+
+--------------
+current running total of time (rough estimate): 24 hours and 15 minutes
