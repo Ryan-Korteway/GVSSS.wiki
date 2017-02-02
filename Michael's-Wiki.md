@@ -68,4 +68,11 @@ At this time it looks like we would need each driver to give us their braintree 
 does not seem ideal.  Also set up a small Python server that sends clients their client/transaction
 ID's needed to process a transaction.  time - 13 hours
 
-TOTAL TIME: 33 hrs
+1/30/17
+met with group 1 hour before feasibility study 
+researched other payment methods such as dwolla and paypal for 1 hour
+
+2/1/17
+met with group 1 hour
+
+TOTAL TIME: 36 hrs
