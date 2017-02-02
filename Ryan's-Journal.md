@@ -1,4 +1,6 @@
+
 worked on launch image briefly for 5 minutes, 10:20 to 10:25 pm on 1-10-17
+
 --------------------------------------------------------------
 Git bootcamp: 1-11-17 about an hour. Screenshot/copy-paste of terminal window throughout the exercises:
 
@@ -133,4 +135,11 @@ worked on the database schema and discussing its contents with my partners.
 Worked on integrating firebase into the existing UI and testing the creation of both rider and driver accounts and their various fields within the database.
 
 --------------
-current running total of time (rough estimate): 24 hours and 15 minutes
+
+2 - 2 - 17 1:00 pm to 1:55 pm.
+
+Group meeting in the peer collaboration space.
+
+-----
+
+current running total of time (rough estimate): 25 hours and 10 minutes
