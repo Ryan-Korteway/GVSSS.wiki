@@ -142,4 +142,8 @@ Group meeting in the peer collaboration space.
 
 -----
 
-current running total of time (rough estimate): 25 hours and 10 minutes
+2 - 2 - 17 2:45 pm to 3:00 pm.
+
+quick online researching of various swift and firebase functions to implement the messaging between users functionality we need in our app.
+
+current running total of time (rough estimate): 25 hours and 25 minutes
