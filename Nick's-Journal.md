@@ -1,4 +1,10 @@
-Total Time: 27 hrs  
+Total Time: 28 hrs  
+
+1/30/2017  
+1500-1600  
+Group meeting to prep for feasibility presentations.  
+Time: 1 hr  
+_______________________
 
 1/28/2017  
 1300-2030  
