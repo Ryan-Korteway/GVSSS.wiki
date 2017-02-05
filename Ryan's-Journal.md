@@ -146,4 +146,12 @@ Group meeting in the peer collaboration space.
 
 quick online researching of various swift and firebase functions to implement the messaging between users functionality we need in our app.
 
-current running total of time (rough estimate): 25 hours and 25 minutes
+--------
+
+2 - 5 - 17 2:32 pm to 6:32 pm
+
+Working on the pop up messaging that will be used to allow user to communicate with each other. Also tied into this work was the necessary set up of calls to and from the firebase back end to implement the responses of acceptances and refusals of trip offers. Also fixed a small bug that resulted in different operators ! and ? resulting in different paths and assignments.
+
+-------------------
+
+current running total of time (rough estimate): 29 hours and 25 minutes
