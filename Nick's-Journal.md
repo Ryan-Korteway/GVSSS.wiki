@@ -1,4 +1,16 @@
-Total Time: 28 hrs  
+Total Time: 39.5 hrs  
+
+2/7/2017  
+0730-1800  
+Refactoring UI code, improving and making major changes to UI. Xcode and Swift research into how to accomplish certain features like drop down menus, table spacing, container views, etc. Creating a new "Ride Mode" view, creating an "Account/Settings" view. Integrating Firebase into the account/settings view.  
+Time: 10.5 hrs  
+_______________________
+
+2/1/2017  
+1500-1600  
+Group meeting, discussed liability concerns, progress on payment features and Firebase features.
+Time: 1 hr  
+_______________________
 
 1/30/2017  
 1500-1600  
