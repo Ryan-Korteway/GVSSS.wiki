@@ -75,4 +75,7 @@ researched other payment methods such as dwolla and paypal for 1 hour
 2/1/17
 met with group 1 hour
 
-TOTAL TIME: 36 hrs
+2/5/17-2/6/17
+researched venmo in app links, wrote legal questions for our meeting with legal counselor - 1.5 hrs
+
+TOTAL TIME: 37.5 hrs
