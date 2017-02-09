@@ -154,4 +154,10 @@ Working on the pop up messaging that will be used to allow user to communicate w
 
 -------------------
 
-current running total of time (rough estimate): 29 hours and 25 minutes
+2 - 8 - 17, 6:00 pm to 7:00 pm and 8:30 pm to 8:45 pm
+
+Group meeting discussing what to do during the remainder of the sprint and discussing our various techniques and options for implementing the features we wish to use in our project. The second time of 15 minutes was me doing a brief bit of research as to what I had decided to work on over the weekend while the UI gets finalized more completely.
+
+---------------------
+
+current running total of time (rough estimate): 30 hours and 40 minutes
