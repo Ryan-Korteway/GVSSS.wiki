@@ -136,7 +136,7 @@ Worked on integrating firebase into the existing UI and testing the creation of 
 
 --------------
 
-2 - 2 - 17 1:00 pm to 1:55 pm.
+2 - 1 - 17 1:00 pm to 1:55 pm.
 
 Group meeting in the peer collaboration space.
 
@@ -165,4 +165,44 @@ Group meeting discussing what to do during the remainder of the sprint and discu
 working on auto populating and removing of drivers into the active drivers section of the database to be used for ride queries and rider-driver pairings, worked on the actual coding of rider/driver automatic pairings, not finished but I believe I have a good start made, just need to understand why the length of the array is not being updated despite items seemingly being added to the array properly.
 
 --------------------------------------------------------------
-current running total of time (rough estimate): 35 hours and 30 minutes
+BACK TRACK SESSION AS I FILL IN MEETINGS THAT I DIDN'T TAKE INTO ACCOUNT AT THE TIME!!!
+--------------------------------------------------------------
+1 - 12 - 17 12 pm to 1:30 pm
+
+First group meeting for an hour and a half, discussing prospectus requirements and some of the initial ideas and problems we will face during the creation of the app
+
+--------------------------------------------------------------
+
+1 - 16 - 17 11 am to 12 pm
+
+1 hour spent with michael at the mary idema pew library reviewing what i had studied in xcode/swift over the weekend on my own.
+
+--------------------------------------------------------------
+
+1 - 20 - 17 3:00 pm to 4:00 pm 
+
+online group meeting to discuss various aspects of the project and to report as to how we all were doing on our respective tasks.
+
+--------------------------------------------------------------
+
+1 - 23 - 17 4 pm to 5 pm
+
+meeting with the group in the Math Peer Collaboration space, discussing the connections and layout between the UI and firebase.
+
+--------------------------------------------------------------
+
+1 - 26 - 17 1 pm to 2 pm 
+
+group meeting to discuss user log ins/registrations and how to handle the rider/driver data sets in firebase 
+
+--------------------------------------------------------------
+
+1 - 30 - 17 3 pm to 4 pm
+
+working as a group on the feasibility report/presentation in the Mathematics peer collaboration space.
+
+--------------------------------------------------------------
+END OF BACKTRACK MODE, I SWEAR I ATTENDED ALL OF THESE MEETINGS, I JUST DIDN'T CONSIDER THEM AS "TIME SPENT ON THE PROJECT" AT THE TIME.
+--------------------------------------------------------------
+
+current running total of time (rough estimate): 42 hours and 00 minutes
