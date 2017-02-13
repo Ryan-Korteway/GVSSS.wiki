@@ -160,4 +160,9 @@ Group meeting discussing what to do during the remainder of the sprint and discu
 
 ---------------------
 
-current running total of time (rough estimate): 30 hours and 40 minutes
+2 - 12 - 17, 3:20 pm to 6:00 pm, 6:15 to 6:30 pm, 7:10 pm to 8:30 pm, 9:00 to 9:20 pm, 10:10 to 10:25 pm
+
+working on auto populating and removing of drivers into the active drivers section of the database to be used for ride queries and rider-driver pairings, worked on the actual coding of rider/driver automatic pairings, not finished but I believe I have a good start made, just need to understand why the length of the array is not being updated despite items seemingly being added to the array properly.
+
+--------------------------------------------------------------
+current running total of time (rough estimate): 35 hours and 30 minutes
