@@ -1,4 +1,13 @@
-Total Time: 39.5 hrs  
+Total Time: 48 hrs  
+
+2/12/2017  
+0800-1200  
+Making improvements to the "Ride Mode" view controllers' UI's. Learning how to manipulate backgrounds, opacities, and perform simple animation on objects.
+
+1630-2100
+Create the "Drive Mode" views/storyboards and linked up its navigation to the menu controller. Created a mockup of how a user might "go online" as an active driver. 
+Time: 8.5 hrs  
+_______________________
 
 2/7/2017  
 0730-1800  
