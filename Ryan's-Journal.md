@@ -202,7 +202,9 @@ group meeting to discuss user log ins/registrations and how to handle the rider/
 working as a group on the feasibility report/presentation in the Mathematics peer collaboration space.
 
 --------------------------------------------------------------
+
 END OF BACKTRACK MODE, I SWEAR I ATTENDED ALL OF THESE MEETINGS, I JUST DIDN'T CONSIDER THEM AS "TIME SPENT ON THE PROJECT" AT THE TIME.
+
 --------------------------------------------------------------
 
 current running total of time (rough estimate): 42 hours and 00 minutes
