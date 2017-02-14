@@ -207,4 +207,10 @@ END OF BACKTRACK MODE, I SWEAR I ATTENDED ALL OF THESE MEETINGS, I JUST DIDN'T C
 
 --------------------------------------------------------------
 
-current running total of time (rough estimate): 42 hours and 00 minutes
+2 - 13 - 17 3:00 pm to 5:00 pm
+
+Meeting with teammates and professor engelsma to discuss the app and how to go about implementing certain features of the app and a discussion of new features we could add to the app.
+
+--------------------------------------------------------------
+
+current running total of time (rough estimate): 44 hours and 00 minutes
