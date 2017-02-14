@@ -213,4 +213,10 @@ Meeting with teammates and professor engelsma to discuss the app and how to go a
 
 --------------------------------------------------------------
 
-current running total of time (rough estimate): 44 hours and 00 minutes
+2 - 13 - 17 9 pm to 10 pm
+
+researched notifications and how to generate/handle them so as to use them for inter-user communications.
+
+--------------------------------------------------------------
+
+current running total of time (rough estimate): 45 hours and 00 minutes
