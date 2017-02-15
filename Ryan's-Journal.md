@@ -219,4 +219,10 @@ researched notifications and how to generate/handle them so as to use them for i
 
 --------------------------------------------------------------
 
-current running total of time (rough estimate): 45 hours and 00 minutes
+2 - 14 - 17 7:50 to 9:50 pm
+
+made a pro con list comparing different notification and messaging methods between drivers and the riders requesting rides from them. As a result, I also researched the difference between local and push notifications.
+
+--------------------------------------------------------------
+ 
+current running total of time (rough estimate): 47 hours and 00 minutes
