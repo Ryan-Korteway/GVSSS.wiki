@@ -84,4 +84,15 @@ met with group for ~1 hour
 2/11-2/12/17 
 researched google maps API and started trying to integrate map into our app.  ~3hrs
 
-TOTAL TIME: 41.5 hrs
+2/13/17
+met with group and then Engelsma 3-5
+
+2/14/15
+researched and messed around with KGFloatingDrawer that Engelsma showed us and
+further researched google maps integration. - 3 hours
+
+2/15/16 
+further research floatingdrawer and started implementing it into our existing code
+and met up with group - 3 hours
+
+TOTAL TIME: 49.5 hrs
