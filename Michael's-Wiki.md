@@ -87,12 +87,19 @@ researched google maps API and started trying to integrate map into our app.  ~3
 2/13/17
 met with group and then Engelsma 3-5
 
-2/14/15
+2/14/17
 researched and messed around with KGFloatingDrawer that Engelsma showed us and
 further researched google maps integration. - 3 hours
 
-2/15/16 
+2/15/17 
 further research floatingdrawer and started implementing it into our existing code
 and met up with group - 3 hours
 
-TOTAL TIME: 49.5 hrs
+2/16/17-2/17/17
+tried to implement floating drawer into our app further and met up with Nick 2 hr
+
+2/18/17
+pull NicksBranch because he got the floating drawer working,
+added icons and background to our left drawer menu - 2.5 hrs
+
+TOTAL TIME: 54 hrs
