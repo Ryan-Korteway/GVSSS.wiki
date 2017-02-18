@@ -2,7 +2,7 @@ Total Time: 53.5 hrs
 
 2/17/2017  
 1900-0030  
-Revamped UI with KGFloatingDrawer menu. Began implementation of Google Maps.
+Revamped UI with KGFloatingDrawer menu. Began implementation of Google Maps.  
 Time: 3.5 hrs  
 _______________________
 
