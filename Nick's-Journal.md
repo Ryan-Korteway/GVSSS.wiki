@@ -1,4 +1,16 @@
-Total Time: 48 hrs  
+Total Time: 53.5 hrs  
+
+2/17/2017  
+1900-0030  
+Revamped UI with KGFloatingDrawer menu. Began implementation of Google Maps.
+Time: 3.5 hrs  
+_______________________
+
+2/13/2017  
+1500-1700  
+Team meeting, then chat with Prof. Engelsma about UI and features.
+Time: 2 hrs  
+_______________________
 
 2/12/2017  
 0800-1200  
