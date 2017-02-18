@@ -225,4 +225,12 @@ made a pro con list comparing different notification and messaging methods betwe
 
 --------------------------------------------------------------
  
-current running total of time (rough estimate): 47 hours and 00 minutes
+2 - 17/18 - 17
+
+2:20 pm to 3 pm, 5:55 pm to 6:05 pm, 8:10 pm to 8:50 pm, 9:00 pm to 9:10 pm, 9:48 pm to 11:25 pm, 11:35 pm to 12:12 am
+
+Work consisted of starting/working on the sprint 1 presentation, sprint 1 report document, and playing around with the database schema and playing around with notifications and messaging between the potential users about ride requests.
+
+--------------------------------------------------------------
+ 
+current running total of time (rough estimate): 49 hours and 50 minutes
