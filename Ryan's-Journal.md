@@ -233,4 +233,12 @@ Work consisted of starting/working on the sprint 1 presentation, sprint 1 report
 
 --------------------------------------------------------------
  
-current running total of time (rough estimate): 49 hours and 50 minutes
+2 - 18 - 17
+
+10:30 am to 10:40 am and 11:45 am to 2:25
+
+work consisted of brainstorming about how to implement the automatic pairing of drivers and riders and implementing the proper firebase logic and calls into the new UI which involve KGFloatingDrawers.
+
+--------------------------------------------------------------
+
+current running total of time (rough estimate): 52 hours and 40 minutes
