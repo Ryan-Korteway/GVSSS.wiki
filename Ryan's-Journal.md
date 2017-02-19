@@ -235,10 +235,22 @@ Work consisted of starting/working on the sprint 1 presentation, sprint 1 report
  
 2 - 18 - 17
 
-10:30 am to 10:40 am and 11:45 am to 2:25
+10:30 am to 10:40 am and 11:45 am to 2:25 pm
 
 work consisted of brainstorming about how to implement the automatic pairing of drivers and riders and implementing the proper firebase logic and calls into the new UI which involve KGFloatingDrawers.
 
 --------------------------------------------------------------
 
-current running total of time (rough estimate): 52 hours and 40 minutes
+2 - 19 - 17
+
+12:35 pm to 12:55 pm 
+
+researching and touching up the code. 
+
+1:10 pm to 2:55 pm, 3:05 pm to 4:25 pm, 
+
+further researching, code touching, up as well as cleaning up the report and presentation as well.
+
+--------------------------------------------------------------
+
+current running total of time (rough estimate): 56 hours and 05 minutes
