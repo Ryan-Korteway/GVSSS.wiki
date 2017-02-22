@@ -1,4 +1,10 @@
-Total Time: 53.5 hrs  
+Total Time: 54.5 hrs  
+
+2/20/2017  
+1500-1600  
+Team meeting-discussed UI changes and merging issues.  
+Time: 1 hr 
+_______________________
 
 2/17/2017  
 1900-0030  
