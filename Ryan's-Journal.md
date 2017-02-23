@@ -253,4 +253,14 @@ further researching, code touching, up as well as cleaning up the report and pre
 
 --------------------------------------------------------------
 
-current running total of time (rough estimate): 56 hours and 05 minutes
+2-22-17 9 am to 9:45 am
+
+met with Dr. Engelsma to discuss how to better enable for the pairing of riders and drivers.
+
+10:15 to 10:30 am
+
+slight research and brainstorming on how to implement what was discussed in the meeting.
+
+--------------------------------------------------------------
+
+current running total of time (rough estimate): 57 hours and 05 minutes
