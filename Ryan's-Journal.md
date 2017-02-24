@@ -263,4 +263,14 @@ slight research and brainstorming on how to implement what was discussed in the 
 
 --------------------------------------------------------------
 
-current running total of time (rough estimate): 57 hours and 05 minutes
+2-23-17 1:00 pm to 3:15 pm
+
+Meeting with small business lawyer and discussing as a group how to go about asking for rides and also discussing different parts of the ui and how to manage things in firebase.
+
+8:20 pm to 11:25 pm
+
+investigated how to integrate firebase into a table view controller and how to add and delete items from said list in app and in firebase as well.
+
+--------------------------------------------------------------
+
+current running total of time (rough estimate): 62 hours and 25 minutes
