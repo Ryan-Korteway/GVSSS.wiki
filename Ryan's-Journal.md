@@ -273,4 +273,14 @@ investigated how to integrate firebase into a table view controller and how to a
 
 --------------------------------------------------------------
 
-current running total of time (rough estimate): 62 hours and 25 minutes
+2-24-17 12:45 to 12:55 
+
+research and experimentation with an online tutorial to learn about how table views can be filled with firebase information.
+
+10:26 to 10:31 pm
+
+GVBandwagon protocol and structure definitions.
+
+--------------------------------------------------------------
+
+current running total of time (rough estimate): 62 hours and 40 minutes
