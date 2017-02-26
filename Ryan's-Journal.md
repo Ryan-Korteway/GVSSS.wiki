@@ -283,4 +283,18 @@ GVBandwagon protocol and structure definitions.
 
 --------------------------------------------------------------
 
-current running total of time (rough estimate): 62 hours and 40 minutes
+2-25-17 11:15 am to 1:25 pm
+
+1:45 pm to 2:20 pm
+
+playing with the notification center and its customizable actions as well as starting to integrate the observers and their setup/teardown and various necessary bits of supporting logic in my app delegate.
+
+--------------------------------------------------------------
+
+2-26-17 4:20 pm to 5:20 pm 
+
+further working on the delegates, observers, and local notifications with customized actions. As well as informing my partners as to what I had done and learned over the weekend.
+
+--------------------------------------------------------------
+
+current running total of time (rough estimate): 66 hours and 25 minutes
