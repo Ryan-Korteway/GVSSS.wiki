@@ -297,4 +297,14 @@ further working on the delegates, observers, and local notifications with custom
 
 --------------------------------------------------------------
 
-current running total of time (rough estimate): 66 hours and 25 minutes
+2-27-17 
+
+3 pm to 4:45 talking with nick and Dr Engelsma about the research I have done and on the side projects I have used to learn. 
+
+9:10 pm to 9:25 pm, 9:35 pm to 10:35 pm Started to implement in my project what Engelsma, Nick, and I had discussed earlier on in the day. Including making a child of KGFloatingDrawers and using it to trigger a function in the center view controller if it was also a view controller with the function I wanted to call in it.  
+
+Part of the time was also spent entering this journal update.
+
+--------------------------------------------------------------
+
+current running total of time (rough estimate): 69 hours and 25 minutes
