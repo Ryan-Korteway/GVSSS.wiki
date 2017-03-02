@@ -307,4 +307,10 @@ Part of the time was also spent entering this journal update.
 
 --------------------------------------------------------------
 
-current running total of time (rough estimate): 69 hours and 25 minutes
+3-1-17
+
+3 pm to 5:30 pm talked with Nick, Mike, and Dr. Engelsma about the app, where we stand now, and how to get our respective code bases back into sync so that we can work together to each work on a portion of the app over the break and the rest of the sprint.
+
+--------------------------------------------------------------
+
+current running total of time (rough estimate): 71 hours and 55 minutes
