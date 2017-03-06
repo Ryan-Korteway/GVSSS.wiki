@@ -320,4 +320,4 @@ Part of the time was also spent entering this journal update.
 Fixing my copy of the code, playing around with the local notifications and how to store and retrieve data within the notification to be used later within the custom actions being run, preparing the observers in App Delegate
 for the change to everything being in a KGDrawer. 
 
-current running total of time (rough estimate): 76 hours and 30 minutes
+current running total of time (rough estimate): 74 hours and 30 minutes
