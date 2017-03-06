@@ -102,4 +102,14 @@ tried to implement floating drawer into our app further and met up with Nick 2 h
 pull NicksBranch because he got the floating drawer working,
 added icons and background to our left drawer menu - 2.5 hrs
 
-TOTAL TIME: 54 hrs
+2/23/17 
+met with small business lawyer then did various research 3.5 hrs
+
+2/25/17
+did various google maps research and started looking at user agreements  - 1.5  hrs
+
+3/1/17
+me with Ryan and Nick and discussed what we would be finishing by the end of break
+2.5 hrs
+
+TOTAL TIME: 61.5 hrs
