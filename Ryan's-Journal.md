@@ -313,4 +313,11 @@ Part of the time was also spent entering this journal update.
 
 --------------------------------------------------------------
 
-current running total of time (rough estimate): 71 hours and 55 minutes
+3 - 6 - 17 
+
+12:55 pm to 2:40 pm, 4:35 pm to 4:55 pm, 5 pm to 5:30 pm
+
+Fixing my copy of the code, playing around with the local notifications and how to store and retrieve data within the notification to be used later within the custom actions being run, preparing the observers in App Delegate
+for the change to everything being in a KGDrawer. 
+
+current running total of time (rough estimate): 76 hours and 30 minutes
