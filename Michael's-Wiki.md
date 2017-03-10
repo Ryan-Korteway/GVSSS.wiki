@@ -112,4 +112,14 @@ did various google maps research and started looking at user agreements  - 1.5  
 me with Ryan and Nick and discussed what we would be finishing by the end of break
 2.5 hrs
 
-TOTAL TIME: 61.5 hrs
+3/5/17
+researched Terms and conditions and began writing - 1 hr
+
+3/6/17
+began and finished first draft of privacy policy, continued research and work on
+Terms and Conditions - 2.5 hrs
+
+3/7/17
+continued work on terms and conditions and met with group - 2 hr
+
+TOTAL TIME: 67 hrs
