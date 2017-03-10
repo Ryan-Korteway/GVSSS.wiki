@@ -320,4 +320,18 @@ Part of the time was also spent entering this journal update.
 Fixing my copy of the code, playing around with the local notifications and how to store and retrieve data within the notification to be used later within the custom actions being run, preparing the observers in App Delegate
 for the change to everything being in a KGDrawer. 
 
-current running total of time (rough estimate): 74 hours and 30 minutes
+--------------------------------------------------------------
+
+3 - 7 - 17 6 pm to 8:40 pm
+
+working on the observers and protocols and how they will interact with the other view controllers within the app.
+
+--------------------------------------------------------------
+
+3 - 8 - 17 11:30 am to 11:45 am, 12:10 pm to 1:35 pm, 1:45 pm to 1:55 pm, 2:25 pm to 2:55 pm. (2 hr and 20 mins by my math)
+
+integrating local notifications and the observers into the latest version of the UI that nick posted the night before. Testing still needs to be done and my observers/switch statements may be a bit notification happy at the moment so they may need a touch more refinement at the moment. Also did brainstorming/refining on how to trigger the "end of the ride" and/or "ride cancelled" logic into the app so that riders/drivers can end the ride at any time and either be free of the commitment or be at the end of the ride and then able to rate the other person involved and pay them/ask for payment.
+
+--------------------------------------------------------------
+
+current running total of time (rough estimate): 79 hours and 30 minutes
