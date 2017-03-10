@@ -334,4 +334,10 @@ integrating local notifications and the observers into the latest version of the
 
 --------------------------------------------------------------
 
-current running total of time (rough estimate): 79 hours and 30 minutes
+3 - 10 - 17 12:45 pm to 1:30 pm
+
+Cleaning house after improperly using NSDictionaries and testing out using custom colors and researching how to use custom pin icons on our map view.
+
+--------------------------------------------------------------
+
+current running total of time (rough estimate): 80 hours and 15 minutes
