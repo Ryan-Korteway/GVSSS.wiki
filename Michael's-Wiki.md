@@ -122,4 +122,10 @@ Terms and Conditions - 2.5 hrs
 3/7/17
 continued work on terms and conditions and met with group - 2 hr
 
-TOTAL TIME: 67 hrs
+3/8/17
+worked on terms and conditions - 1 hr
+
+3/10/17
+finished first draft of terms and conditions - 2 hr
+
+TOTAL TIME: 70 hrs
