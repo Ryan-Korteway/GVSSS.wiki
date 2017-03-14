@@ -1,4 +1,18 @@
-Total Time: 54.5 hrs  
+Total Time: 59 hrs  
+
+3/1/2017  
+1300-1530  
+Team meeting-discussed what to accomplish over spring break.  
+Time: 2.5 hrs  
+_______________________
+
+
+2/23/2017  
+1300-1500  
+Team meeting with small business counselor.  
+Time: 2 hrs  
+_______________________
+
 
 2/20/2017  
 1500-1600  
