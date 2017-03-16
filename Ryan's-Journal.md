@@ -340,4 +340,24 @@ Cleaning house after improperly using NSDictionaries and testing out using custo
 
 --------------------------------------------------------------
 
-current running total of time (rough estimate): 80 hours and 15 minutes
+3 - 13 - 17 9:30 pm to 10:05 pm
+researched map markers and custom pins.
+
+--------------------------------------------------------------
+
+3-14-17 10:30 am - 11:20 am
+polishing up app delegate to prepare for the observers and the pins and everything else.
+
+--------------------------------------------------------------
+
+3 - 14 - 17 10:30 pm to 11:45 pm
+fixing observer issues and learning about timers for the next portion of the project.
+
+--------------------------------------------------------------
+
+3-15-17 2:20pm to 7:20pm
+fixing various bugs in the process and attempting to prepare the app for the second sprint deadline release.
+
+--------------------------------------------------------------
+
+current running total of time (rough estimate): 87 hours and 25 minutes
