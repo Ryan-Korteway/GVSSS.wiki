@@ -1,4 +1,34 @@
-Total Time: 59 hrs  
+Total Time: 80.5 hrs  
+
+3/17/2017  
+1530-1900  
+Team meeting-discussed what to accomplish over spring break.  
+Time: 3.5 hrs  
+_______________________
+
+3/16/2017  
+2200-0100  
+UI work on a "map marker window" that pops up when the user taps the marker. It displays details about that trip which the drive can accept or decline.  
+Time: 3 hrs  
+_______________________
+
+3/15/2017  
+1400-1930  
+Team meeting, worked on project together. Testing features, fixing bugs. 
+Time: 5.5 hrs  
+_______________________
+
+3/7/2017  
+1100-1800  
+UI work-adding view controllers, updating old ones, placement of elements such as buttons and labels. Testing flow of various user-interface designs. Team meeting from 1500-1700.
+Time: 7 hrs  
+_______________________
+
+3/5/2017  
+0730-1000  
+UI work-adding view controllers and google map location features.  
+Time: 2.5 hrs  
+_______________________
 
 3/1/2017  
 1300-1530  
