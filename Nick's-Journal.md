@@ -1,4 +1,10 @@
-Total Time: 80.5 hrs  
+Total Time: 88 hrs  
+
+3/18/2017  
+1230-2000  
+Team work session with Ryan via Google Hangouts. Many improvements to the UI/design and implemented photo uploading to Firebase.
+Time: 7.5 hrs  
+_______________________
 
 3/17/2017  
 1530-1900  
