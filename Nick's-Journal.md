@@ -1,4 +1,10 @@
-Total Time: 88 hrs  
+Total Time: 90.5 hrs  
+
+3/18/2017  
+2230-0100  
+UI improvements and additions-fixed picture downloading and added menu icons.
+Time: 2.5 hrs  
+_______________________
 
 3/18/2017  
 1230-2000  
