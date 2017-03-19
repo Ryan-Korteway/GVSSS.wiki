@@ -128,4 +128,12 @@ worked on terms and conditions - 1 hr
 3/10/17
 finished first draft of terms and conditions - 2 hr
 
-TOTAL TIME: 70 hrs
+3/15/17
+met with group 4 hrs
+worked at home 1 hr
+
+3/19/17
+did a google hangouts meeting to do testing on our app and added realtime pins,
+worked on our sprint 2 report and presentation slides - 6.5
+
+TOTAL TIME: 81.5 hrs
