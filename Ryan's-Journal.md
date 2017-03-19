@@ -360,4 +360,21 @@ fixing various bugs in the process and attempting to prepare the app for the sec
 
 --------------------------------------------------------------
 
-current running total of time (rough estimate): 87 hours and 25 minutes
+3-17-17 3:30 pm to 7:25 pm (3 hrs 55 mins)
+worked on the observers and the redirections to register for the app etc. and the custom location tracking.
+
+--------------------------------------------------------------
+
+3-18 -17 12:30 pm to 4:35 pm, 5:20 pm to 8:20 pm, 8:55 pm to 10:35 pm, 11:05 pm to 12:15 (4 hrs 5 mins + 3 hours + 1 hr 40 mins + 1 hr 10 mins. = 9 hr 55 mins)
+
+working on the observer paths for the realtime pins and various functions to allow for riders and drivers to request/offer each other rides. And fixing the mother of all view controller conflicts, 3+ different functions wanting to be interwoven line by line with each other.
+
+--------------------------------------------------------------
+
+3-19-17 11:20 am to 4:55 pm, 5:05 pm to 7:15 pm (5 hr 35 mins + 2 hr 10 mins = 7 hr 45 mins)
+
+large amounts of realtime pin work for observing lat/long changes and allowing for requests and accepts in the app. Also worked on the reports and slideshows needed for the end of the sprint.
+
+--------------------------------------------------------------
+
+current running total of time (rough estimate): 109 hours and 00 minutes
