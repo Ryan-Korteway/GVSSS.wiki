@@ -1,4 +1,10 @@
-Total Time: 90.5 hrs  
+Total Time: 92.5 hrs  
+
+3/20/2017  
+2200-0000  
+UI improvements to menu, user panel, and ride request views.
+Time: 2 hrs  
+_______________________
 
 3/18/2017  
 2230-0100  
