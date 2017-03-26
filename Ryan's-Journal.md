@@ -377,4 +377,21 @@ large amounts of realtime pin work for observing lat/long changes and allowing f
 
 --------------------------------------------------------------
 
-current running total of time (rough estimate): 109 hours and 00 minutes
+3-23-17 30 mins.
+12 pm to 12:30 pm meeting as a group to discuss what to do next/have done before the end of sprint 3/release.
+(times are an estimate, didn't keep well enough track of my times this day)
+
+--------------------------------------------------------------
+
+3 - 24/25 -17 2 hr 45 mins 
+3:00 pm to 5:15 pm talking about what still needs to be worked on and did a few practice tests with Nick.
+
+11:05 pm to 12:35 am working on a proof of concept to see if we could properly use table view controllers to have riders select the paths they want to go down to pull up the data they want.
+
+--------------------------------------------------------------
+3-25-17 2hrs
+6:05 pm - 8:05 pm working on history page, active ride details page, being able to pull down the rider or drivers ratings when they open the menu panel.
+
+--------------------------------------------------------------
+
+current running total of time (rough estimate): 114 hours and 15 minutes
