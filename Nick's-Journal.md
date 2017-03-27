@@ -1,14 +1,38 @@
-Total Time: 92.5 hrs  
+Total Time: 102 hrs  
+
+3/26/2017  
+1500-1800  
+Team meeting/work session.  
+
+2000-2130  
+Addition of time and date selection in ride requests/UI changes.  
+Time: 4.5 hrs  
+_______________________
+
+3/24/2017  
+1500-1700  
+Team meeting/work session.  
+
+1900-2100
+Working on UI/ride request view controllers.  
+Time: 4 hrs  
+_______________________
+
+3/23/2017  
+1200-1300  
+Team meeting.  
+Time: 1 hr  
+_______________________
 
 3/20/2017  
 2200-0000  
-UI improvements to menu, user panel, and ride request views.
+UI improvements to menu, user panel, and ride request views.  
 Time: 2 hrs  
 _______________________
 
 3/18/2017  
 2230-0100  
-UI improvements and additions-fixed picture downloading and added menu icons.
+UI improvements and additions-fixed picture downloading and added menu icons.  
 Time: 2.5 hrs  
 _______________________
 
