@@ -1,4 +1,10 @@
-Total Time: 102 hrs  
+Total Time: 105 hrs  
+
+3/27/2017  
+1500-1800  
+Team meeting and work session.  
+Time: 3 hrs  
+_______________________
 
 3/26/2017  
 1500-1800  
