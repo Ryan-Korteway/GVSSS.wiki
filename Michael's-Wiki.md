@@ -136,4 +136,18 @@ worked at home 1 hr
 did a google hangouts meeting to do testing on our app and added realtime pins,
 worked on our sprint 2 report and presentation slides - 6.5
 
-TOTAL TIME: 81.5 hrs
+3/22/17
+researched pins and google places - 1.5 hrs
+
+3/23/17 
+met with group for 1 hr
+
+3/27/17
+met with group 3 hrs to test and work on pins then worked independently 1 hr
+
+3/29/17
+prepped for meeting with group 1 hr.
+
+TOTAL TIME: 89 hrs
+
+
