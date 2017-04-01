@@ -415,7 +415,12 @@ implementing the active ratings and ride numbers. 12:45 pm starting to research 
 --------------------------------------------------------------
 
 4-1-17	11:41 am -> 3:41 pm, 4:13 pm to 6:18 pm 6 hrs 5 minutes here
+working on the history pages, history saving, and custom information window/pin actions.
 
 --------------------------------------------------------------
 
-current running total of time (rough estimate): 114 hours and 15 minutes
+Another mass update, my time math as follows, 4 hr 50 + 3 hr 30 + 1 hr 15 + 35 + 6 hrs 5 mins = 14 hrs + 2 hrs 5 mins = 16 hrs 5 mins being added to 114 hrs and 15 mins
+
+--------------------------------------------------------------
+
+current running total of time (rough estimate): 130 hours and 20 minutes
