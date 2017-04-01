@@ -394,4 +394,28 @@ large amounts of realtime pin work for observing lat/long changes and allowing f
 
 --------------------------------------------------------------
 
+3-26-17 3pm to 6:45 pm work. 10:45 pm to 11:50 pm 4 hr and 50 mins
+working on firebase issues and implementing various functions
+
+--------------------------------------------------------------
+
+3-27-17 2:45 pm to 6:15 pm 3 hrs and 30 mins 
+working as a group to return functionality to our realtime pins and making the informational windows dynamic
+
+--------------------------------------------------------------
+
+3-29-17 2:15 to 3:30 pm 1 hr 15 mins 
+working on fixing an issue we see and refer to as Pin Jumping and making sure that data recycling does not introduce incorrect information to our system.
+
+--------------------------------------------------------------
+
+3-30-17 10:45 am to 11:20 am 35 mins here
+implementing the active ratings and ride numbers. 12:45 pm starting to research google maps reset.
+
+--------------------------------------------------------------
+
+4-1-17	11:41 am -> 3:41 pm, 4:13 pm to 6:18 pm 6 hrs 5 minutes here
+
+--------------------------------------------------------------
+
 current running total of time (rough estimate): 114 hours and 15 minutes
