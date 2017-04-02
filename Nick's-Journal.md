@@ -1,4 +1,10 @@
-Total Time: 122 hrs  
+Total Time: 128 hrs  
+
+4/2/2017  
+1030-1630  
+Made the UI look better, implemented a help section, fixed re-sign in.  
+Time: 6 hrs  
+_______________________
 
 4/1/2017  
 1700-0200  
