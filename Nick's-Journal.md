@@ -1,4 +1,28 @@
-Total Time: 105 hrs  
+Total Time: 122 hrs  
+
+4/1/2017  
+1700-0200  
+Ride request changes, image fixes, and many other subtle UI changes.  
+Time: 9 hrs  
+_______________________
+
+3/31/2017  
+1700-2000  
+User panel and ride request fixes and changes.  
+Time: 3 hrs  
+_______________________
+
+3/30/2017  
+2000-2200  
+Ride request changes.  
+Time: 2 hrs  
+_______________________
+
+3/29/2017  
+1400-1700  
+Team meeting and work session.  
+Time: 3 hrs  
+_______________________
 
 3/27/2017  
 1500-1800  
