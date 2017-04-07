@@ -423,4 +423,16 @@ Another mass update, my time math as follows, 4 hr 50 + 3 hr 30 + 1 hr 15 + 35 +
 
 --------------------------------------------------------------
 
-current running total of time (rough estimate): 130 hours and 20 minutes
+4-5-17 3-4:50 pm 1 hr, 50 mins
+
+talking with the guys and with engelsma about the app.
+
+--------------------------------------------------------------
+
+4-6-17 12:05 pm to 12:45 pm 40 mins.
+
+fixing the ride requests and driver map loading. and changing Duration to date within our custom structure to help with the creation of scheduled rides.
+
+--------------------------------------------------------------
+
+current running total of time (rough estimate): 132 hours and 50 minutes
