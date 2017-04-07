@@ -1,4 +1,16 @@
-Total Time: 128 hrs  
+Total Time: 133.5 hrs  
+
+4/7/2017  
+1500-1730  
+Testing and ride request changes.  
+Time: 2.5 hrs  
+_______________________
+
+4/5/2017  
+1900-2200  
+Ride request overhaul.  
+Time: 3 hrs  
+_______________________
 
 4/2/2017  
 1030-1630  
