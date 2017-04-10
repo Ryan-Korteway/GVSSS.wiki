@@ -146,8 +146,29 @@ met with group for 1 hr
 met with group 3 hrs to test and work on pins then worked independently 1 hr
 
 3/29/17
-prepped for meeting with group 1 hr.
+prepped for meeting with group 1 hr, met with group 3 hours
 
-TOTAL TIME: 89 hrs
+4/1/17
+testing 4 hrs
+
+4/2/17
+testing 1.5 hrs
+
+4/5/17
+met with group and Engelsma - 2.5 hrs
+
+4/7/17
+met with group testing, 2.5 hrs
+
+4/8/17
+testing 1 hr
+
+4/9/17
+met with ryan 2 hrs
+
+4/10/17
+1 hr meeting
+
+TOTAL TIME: 106.5 hrs
 
 
