@@ -1,4 +1,39 @@
-Total Time: 133.5 hrs  
+Total Time: 153.5 hrs  
+
+4/24/2017  
+0800-1600  
+Final report and many changes to UI and Firebase calls/pulls.  
+Time: 8 hrs  
+_______________________
+
+
+4/7/2017  
+1400-1730  
+Continued improvements and changes to scheduled rides and layouts of view controllers.  
+Time: 3.5 hrs  
+_______________________
+
+
+4/18/2017  
+1500-1730  
+Testing scheduled ride changes.  
+Time: 2.5 hrs  
+_______________________
+
+
+4/13/2017  
+1900-2100  
+Testing and ride request changes.  
+Time: 2 hrs  
+_______________________
+
+
+4/11/2017  
+1000-1400  
+Scheduled ride integrations/updates/testing.  
+Time: 4 hrs  
+_______________________
+
 
 4/7/2017  
 1500-1730  
