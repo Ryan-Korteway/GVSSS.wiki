@@ -7,7 +7,7 @@ Time: 8 hrs
 _______________________
 
 
-4/7/2017  
+4/20/2017  
 1400-1730  
 Continued improvements and changes to scheduled rides and layouts of view controllers.  
 Time: 3.5 hrs  
