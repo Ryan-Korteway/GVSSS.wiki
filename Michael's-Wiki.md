@@ -169,6 +169,19 @@ met with ryan 2 hrs
 4/10/17
 1 hr meeting
 
-TOTAL TIME: 106.5 hrs
+4/12/17
+Met with Linda Chamberlain and group, 2hr
+
+4/15/17
+testing 1hr
+
+4/20/17
+met up early for PCEC day - 1hr
+
+4/24-25/17
+finished up final report - 2hr
+
+
+TOTAL TIME: 112.5 hrs
 
 
