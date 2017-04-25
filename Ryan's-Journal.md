@@ -435,4 +435,28 @@ fixing the ride requests and driver map loading. and changing Duration to date w
 
 --------------------------------------------------------------
 
-current running total of time (rough estimate): 132 hours and 50 minutes
+4-7-17 2:50 pm to 5:25 pm 2 hr 35 minutes. <<<
+
+testing and fixing various bugs.
+
+--------------------------------------------------------------
+
+4-9-17 11:00 am to 12:30 pm, 1:15 pm to 4:25 pm 4 hrs and 40 minutes
+
+collaborative work to begin implementing scheduled/future rides and the setting up of firebase for said set ups.
+
+--------------------------------------------------------------
+
+4-13-17 10:25 am to 10:55 am 30 minutes
+
+fixing/finished implementing local notifications.
+
+--------------------------------------------------------------
+
+4-24-17 5 pm to 5:30pm 30 minutes.
+
+getting my code ready to run for the video app video recording that later was unneeded.
+
+--------------------------------------------------------------
+
+current running total of time (rough estimate): 141 hours and 05 minutes
